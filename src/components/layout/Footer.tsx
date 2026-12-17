@@ -8,7 +8,7 @@ import { navItems, site } from "@/data/site"
 function FooterColumn({ title, children }: { title: string; children: ReactNode }) {
   return (
     <div>
-      <h2 className="eyebrow mb-6 text-stone">{title}</h2>
+      <h2 className="eyebrow mb-6 text-paper/65">{title}</h2>
       <ul className="space-y-3 text-sm text-paper/80">{children}</ul>
     </div>
   )
@@ -20,7 +20,7 @@ const YEAR = new Date().getFullYear()
 
 export function Footer() {
   return (
-    <footer className="border-t border-paper/10 bg-ink text-paper">
+    <footer className="border-t border-paper/10 bg-wine text-paper">
       <div className="frame pt-24 pb-10 md:pt-36">
         <div className="grid grid-cols-2 gap-x-6 gap-y-14 md:grid-cols-12">
           <div className="col-span-2 md:col-span-5">
@@ -80,7 +80,7 @@ export function Footer() {
         </p>
 
         <div className="mt-10 flex flex-col gap-4 border-t border-paper/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="eyebrow text-stone">
+          <p className="eyebrow text-paper/65">
             © {YEAR} {site.name}. Todos os direitos reservados.
           </p>
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-10">
@@ -88,7 +88,7 @@ export function Footer() {
             <button
               type="button"
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-              className="eyebrow inline-flex cursor-pointer items-center gap-2 self-start text-stone transition-colors duration-500 hover:text-paper"
+              className="eyebrow inline-flex cursor-pointer items-center gap-2 self-start text-paper/65 transition-colors duration-500 hover:text-paper"
             >
               Voltar ao topo
               <ArrowUp aria-hidden className="size-3.5 stroke-[1.25]" />

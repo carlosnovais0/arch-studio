@@ -12,6 +12,7 @@
   --color-stone: #8a857c;
   /* Variação mais escura do cinza pedra para texto pequeno sobre o off-white (contraste AA) */
   --color-stone-deep: #5f5a52;
+  --color-wine: #5a1a1c;
 
   --font-serif: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
